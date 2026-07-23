@@ -1,10 +1,14 @@
 # Detection-and-Classification-of-Alzheimers-Disease
-The purpose of this paper is to detect Alzheimer’s Disease using Deep Learning and Machine Learning algorithms on the early basis which is being further optimized using CSA(Crow Search Algorithm). Alzheimer’s is one of kind and fatal. The early detection of Alzheimer’s Disease because of it’s progressive risk and patients all around the world. Early detection of AD is promising as it can help lot of patients to predetermine the condition they may face in future. AD being progressive, can be prevented if detected early. On worse stage, the curing of this disease is very difficult and expensive. So, by analyzing the consequences of AD, we can make use of Artificial intelligence technology by using MRI scanned images to classify the patients if they may or may not have AD in future. Using of Bio-inspired algorithm can maximize the result and accuracy for this purpose. After comparing the results of the various AI technologies, CSA came to be the best approach, using it with ML algorithms. 
+This project focuses on the early detection of Alzheimer's Disease (AD) using Artificial Intelligence (AI). Early diagnosis is important because Alzheimer's is a progressive disease, and identifying it at an early stage can help improve treatment and patient care.
+The system uses MRI brain scans along with Deep Learning and Machine Learning techniques. A bio-inspired optimization method called the Crow Search Algorithm (CSA) is used to improve the performance and accuracy of the machine learning models.
 
 # Proposed Methodology:
-1.	Data Acquisition (Datasets): The MRI scan images datasets were used from the ADNI(Alzheimer’s Disease Neuroimaging Initiative) who provide these data for research work. The dataset units comprised of .nii format (Neuroimaging Informatics Technology Initiative). This MRI data set consists typically of various combination of images representing the projection of an anatomical volume onto an image plane (projection or planar imaging), a series of images representing thin slices through a volume (tomographic or multi-slice two-dimensional imaging).
-
-2.	Data pre-processing : Optimal slices were selected to provide us with the details on maximum information about the subjects’ brains i.e. the middle most slices along the y-direction. The images were converted into a single channeled image(Gray-Scale).
+1.	Data Collection
+MRI brain scan data is obtained from the Alzheimer's Disease Neuroimaging Initiative (ADNI) dataset.
+The scans are provided in NIfTI (.nii) format, a standard format for medical imaging.
+2.  Data Preprocessing
+The most informative middle slices of each MRI scan are selected.
+Images are converted to grayscale to reduce complexity while preserving important brain features.
 
 # Methods:
 1)	CNN for MRI classification
